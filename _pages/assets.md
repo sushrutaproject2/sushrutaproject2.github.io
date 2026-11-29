@@ -12,8 +12,8 @@ children:
     permalink: https://wujastyk.github.io/bibliographies
   - title: SARIT and GRETIL corpus search
     permalink: https://wujastyk.github.io/SARIT-corpus/
-  - title: "Index to Singh & Chunekar's Glossary of ... Bṛhattrayī"
-    permalink: https://sushrutaproject.github.io/glossaries/singh-chunekar-1972/
+  - title: "Indexes to: Glossary of ... Bṛhattrayī & Āyurvedīya Mahākośa"
+    permalink: https://sushrutaproject.github.io/glossaries/
   - divider: true
   - title: TEI Scholar plugin for editing XML Suśruta Project files
     permalink: https://sushrutaproject.github.io/TEI-scholar-Codium-plugin/
