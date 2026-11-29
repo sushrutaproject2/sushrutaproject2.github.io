@@ -17,6 +17,8 @@ children:
   - divider: true
   - title: TEI Scholar plugin for editing XML Suśruta Project files
     permalink: https://sushrutaproject.github.io/TEI-scholar-Codium-plugin/
+  - title: "TEI Author View: reading and typing TEI without the tags"
+    permalink: https://sushrutaproject.github.io/tei-author-view/
   - title: Dedicated editing interface for Saktumiva 2
     permalink: https://sushrutaproject.github.io/saktumiva2-editor/
   - title: "Sūcī: A bibliography manager with Indic characteristics"
