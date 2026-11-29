@@ -1,4 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sushrutaproject2.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sushrutaproject2.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-11-23T19:56:18+00:00</updated><id>https://sushrutaproject2.github.io/feed.xml</id><title type="html">The Compendium of Suśruta in Time and Space</title><subtitle>A project on the history of medicine at the University of Alberta, studying the evolution of the Compendium of Suśruta between the ninth and nineteenth centuries.</subtitle><author><name>Dominik Wujastyk</name></author><entry><title type="html">Sūcī: A Bibliography Manager with Indic Characteristics</title><link href="https://sushrutaproject2.github.io/blog/2026/asset-suci-bibliography-manager/" rel="alternate" type="text/html" title="Sūcī: A Bibliography Manager with Indic Characteristics" /><published>2026-11-23T09:06:00+00:00</published><updated>2026-11-23T09:06:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/asset-suci-bibliography-manager</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/asset-suci-bibliography-manager/"><![CDATA[<p>This post is the last of a series on the items in the <a href="https://sushrutaproject2.github.io/resources/">Assets</a> menu of this website, which I have written over the last two months together with Claude.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sushrutaproject2.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sushrutaproject2.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-11-29T22:22:37+00:00</updated><id>https://sushrutaproject2.github.io/feed.xml</id><title type="html">The Compendium of Suśruta in Time and Space</title><subtitle>A project on the history of medicine at the University of Alberta, studying the evolution of the Compendium of Suśruta between the ninth and nineteenth centuries.</subtitle><author><name>Dominik Wujastyk</name></author><entry><title type="html">TEI Author View: Reading and Typing TEI Without the Tags</title><link href="https://sushrutaproject2.github.io/blog/2026/asset-tei-author-view/" rel="alternate" type="text/html" title="TEI Author View: Reading and Typing TEI Without the Tags" /><published>2026-11-29T10:00:00+00:00</published><updated>2026-11-29T10:00:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/asset-tei-author-view</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/asset-tei-author-view/"><![CDATA[<p>This post is one of a series on the items in the <a href="https://sushrutaproject2.github.io/resources/">Assets</a> menu of this website, which I have written together with Claude.</p>
+
+<h2 id="the-problem">The problem</h2>
+
+<p>A TEI transcription is not easy to read as XML. In a verse of the <em>Suśrutasaṃhitā</em> the words are interrupted by <code>&lt;lg&gt;</code>, <code>&lt;l&gt;</code>, <code>&lt;caesura/&gt;</code>, <code>&lt;trailer&gt;</code> and the anchors of notes, and the text itself can be the smaller part of what is on the screen. Reading a chapter through, or checking a transcription against the manuscript, is slow work in that form.</p>
+
+<p>The oXygen XML Editor answers this with its Author mode, which shows the same file as formatted text, more like a word processor. Those of us who have moved from oXygen to the free editors VS Code and VSCodium missed it. As far as I could find, nothing similar existed for them.</p>
+
+<h2 id="what-it-does">What it does</h2>
+
+<p><a href="https://sushrutaproject.github.io/tei-author-view/">TEI Author View</a> adds such a view. With an XML file open, one presses Ctrl+Alt+A, and the file appears beside it laid out as text: verses as verses, headings as headings, and elements such as <code>&lt;caesura/&gt;</code>, page breaks and note anchors as small grey labels.</p>
+
+<p><img src="/assets/img/2026-11-29-tei-author-view.png" alt="The XML source of Suśrutasaṃhitā 4.17.35–40 (left) and the same verses in TEI Author View (right)" /></p>
+
+<ul>
+  <li>Clicking on a word pops up the name of the element at that point, and the bar at the foot of the window shows its full path, for example <code>TEI › text › body › div › lg › l</code>. If the XML is open alongside, its cursor moves to the same place.</li>
+  <li>One can type, delete and paste in this view. Each change is written straight into the XML file at that exact place, so the file keeps its own line breaks and indentation. The tags themselves cannot be damaged from here; for changes to the markup, the same key switches back to the XML.</li>
+  <li>An empty verse line, <code>&lt;l/&gt;</code>, appears as a dotted line that one can type into.</li>
+  <li>Notes made with <a href="https://sushrutaproject2.github.io/blog/2026/asset-tei-scholar-plugin/">TEI Scholar</a> are numbered. Pointing at the number shows the note, and notes can be edited in place.</li>
+  <li>The appearance is set by an ordinary CSS stylesheet that uses the names of the TEI elements. A built-in stylesheet covers the common elements, and a project can add its own.</li>
+</ul>
+
+<h2 id="using-it">Using it</h2>
+
+<p>TEI Author View works on its own or alongside TEI Scholar. Users of VSCodium can install it from the Open VSX registry by searching the Extensions view for “TEI Author View”, and it then updates itself when new versions appear. The source code, release files and instructions are at <a href="https://github.com/sushrutaproject/tei-author-view">github.com/sushrutaproject/tei-author-view</a>. Please post bugs and suggestions to <a href="https://github.com/sushrutaproject/tei-author-view/issues">Issues</a>.</p>
+
+<p>I specified the extension, and it was vibe-coded by Claude Opus 5.5 at the end of November 2026.</p>]]></content><author><name>Dominik Wujastyk</name></author><category term="SuśrutaProject" /><category term="assets" /><category term="TEI" /><category term="software" /><category term="Claude" /><summary type="html"><![CDATA[A VS Code and VSCodium extension that shows a TEI file as formatted text, like oXygen's Author mode, and lets one type in it while the markup stays safe]]></summary></entry><entry><title type="html">Sūcī: A Bibliography Manager with Indic Characteristics</title><link href="https://sushrutaproject2.github.io/blog/2026/asset-suci-bibliography-manager/" rel="alternate" type="text/html" title="Sūcī: A Bibliography Manager with Indic Characteristics" /><published>2026-11-23T09:06:00+00:00</published><updated>2026-11-23T09:06:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/asset-suci-bibliography-manager</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/asset-suci-bibliography-manager/"><![CDATA[<p>This post is the last of a series on the items in the <a href="https://sushrutaproject2.github.io/resources/">Assets</a> menu of this website, which I have written over the last two months together with Claude.</p>
 
 <h2 id="what-it-is">What it is</h2>
 
@@ -349,65 +375,4 @@ an insertion in the TEI code of the draft transcript. This passage does not fit 
 
 <h3 id="1619">1.6.19</h3>
 
-<p>Claude adopts K’s <em>uṣasyante</em> (a transcription error for <em>udhvaṃsyante</em>). The better reading is H’s <em>udhvasyante</em>.</p>]]></content><author><name>Jason Birch</name></author><category term="SuśrutaProject" /><category term="AI" /><category term="Claude" /><summary type="html"><![CDATA[Jason Birch compares Claude’s machine-assisted edition of Sūtrasthāna 6 with his own critical edition]]></summary></entry><entry><title type="html">A Vaidya’s Library in Kathmandu</title><link href="https://sushrutaproject2.github.io/blog/2026/a-vaidyas-library-in-kathmandu/" rel="alternate" type="text/html" title="A Vaidya’s Library in Kathmandu" /><published>2026-10-26T00:00:00+00:00</published><updated>2026-10-26T00:00:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/a-vaidyas-library-in-kathmandu</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/a-vaidyas-library-in-kathmandu/"><![CDATA[<p>Madhu Bajra Bajracharya is an ayurvedic doctor who was trained by his father, the late Mana Bajra Bajracharya (d. 2001). They descend from a famous lineage of Buddhist priests, as Mana recounts in his autobiography:</p>
-
-<div class="row align-items-start">
-  <div class="col-sm-4 mt-3 mt-md-0">
-      <figure class="figure"><a href="/assets/img/2026-10-kathmandu-mana-bajra-bajracharya.jpg" class="zoom"><img src="/assets/img/2026-10-kathmandu-mana-bajra-bajracharya.jpg" class="img-fluid rounded z-depth-1" alt="Portrait of Vaidya Mana Bajra Bajracharya in spectacles and a pale shirt, against a background of foliage" loading="eager" /></a>
-  <figcaption class="caption">Vaidya Mana Bajra Bajracharya. (Image: Alan Keith Tillotson 1983, <a href="https://www.ayurvedainnepal.com/introduction/mana-bajra-bajracharya/">Ayurveda in Nepal</a>.)</figcaption>
-</figure>
-
-  </div>
-  <div class="col-sm-8">
-
-    <blockquote>
-      <p>By caste, we are Shakya related to the Shakya of Kapilavastu, the birthplace of Lord Gautama Buddha. During the medieval period, following the principles of Bajrayana, the third advanced stage of Buddhism (following Hinayana and Mahayana), our ancestors received the consecration of Bajrayana. This consecration bestows the title of Bajracharya. To have this title, one must follow the principles of the “Heruka Chaka Samvara Tantra.” Those with the title of Bajracharya are the priests of the Newari Buddhists, one of the ancient inhabitants of Kathmandu Valley.</p>
-
-      <p>In 1937, I received my formal initiation as a Bajracharya, which I needed to be a member of the Bihara. In 1944, I received my consecration as Bajrayana, which I needed to be an authorized Bajracharya. In 1945, I married with Gyani Devi Bajracharya. Marriage is essential for Bajrayana practice. We have a son and four daughters.</p>
-
-      <p>— <a href="https://www.ayurvedainnepal.com/introduction/mana-bajra-bajracharya/">Mana Bajra Bajracharya, “Introduction”</a></p>
-    </blockquote>
-
-  </div>
-</div>
-
-<p>Vaidya Mana Bajra Bajracharya’s Ayurvedic teachings were the subject of a book first published in 2009 <a class="citation" href="#bajr-2009">(Bajra Bajracharya, 2009)</a>.  In 2015, one of the book’s editors, Alan Tilloton, wrote to Dominik Wujastyk, about the Bajra Bajracharya library of books and manuscripts, noting that the collection was of important cultural value and its future was uncertain.</p>
-
-<h2 id="the-collection">The collection</h2>
-
-<p>According to Madhu Bajra Bajracharya, his father learnt Sanskrit and collected manuscripts of medical works. He became known locally as a collector and was consequently offered manuscripts on many other subjects. As a result, the current collection includes not only medical works but a wide variety of material ranging from grammar and philosophy to narrative, devotional and astrological texts.</p>
-
-<p>Many years ago, Madhu Bajra Bajracharya compiled a handlist of the collection, which he kindly sent to Dominik Wujastyk in private correspondence. <!-- TODO: add date of correspondence --> This handlist indicates that the collection contains many hundreds of manuscripts, at least forty-four of which are on medicine.</p>
-
-<p>I visited Madhu Bajra Bajracharya’s house, where he kindly showed me the collection. It is kept in three large metal cabinets, with each manuscript wrapped in cloth and tied with string. Unfortunately, the manuscripts are currently piled up and jumbled together, so it is impossible to find any particular item without unpacking the cabinets.  A handwritten <a href="https://nextcloud.computecanada.ca/index.php/s/yfwp8XFRtmnQ8Mr?dir=%2F00%20not%20in%20Biswas%2FKathmandu%20-%20private%20collection%20of%20Vaidya%20Madhu%20Bajra%20Bajracharya">handlist was made in 2014</a>.</p>
-
-<h2 id="a-palm-leaf-carakasaṃhitā">A palm-leaf <em>Carakasaṃhitā</em></h2>
-
-<p>Fortunately, during my visit Madhu Bajra Bajracharya managed to find a palm-leaf manuscript of the <em>Carakasaṃhitā</em>, which is recorded as the first entry in the <em>vaidyaśāstra</em> section of his <a href="https://nextcloud.computecanada.ca/index.php/s/yfwp8XFRtmnQ8Mr?dir=%2F00%20not%20in%20Biswas%2FKathmandu%20-%20private%20collection%20of%20Vaidya%20Madhu%20Bajra%20Bajracharya">handlist</a>. It is incomplete and undated, but judging from the condition of the palm leaves and the style of writing, it looked very old to me, possibly earlier than the fifteenth century. This manuscript left me with the impression that the collection likely holds some very old and valuable material.</p>
-
-<h2 id="texts-and-experience">Texts and experience</h2>
-
-<div style="float: right; width: 22%; min-width: 130px; margin: 0.3rem 0 1rem 1.5rem;">
-  <figure class="figure"><a href="/assets/img/2026-10-kathmandu-madhu-bajra-bajracharya.jpg" class="zoom"><img src="/assets/img/2026-10-kathmandu-madhu-bajra-bajracharya.jpg" class="img-fluid rounded z-depth-1" alt="Portrait of Dr Madhu Bajra Bajracharya wearing a patterned Nepali dhaka topi and a grey tweed jacket" loading="lazy" /></a>
-  <figcaption class="caption">Dr Madhu Bajra Bajracharya.</figcaption>
-</figure>
-
-</div>
-
-<p>I had the opportunity to talk to Madhu Bajra Bajracharya about the future of the collection. He feels that his children are not particularly interested in it, and he himself no longer needs it, now that he has fifty years of experience as an ayurvedic doctor. He told me that texts are useful for those learning Ayurveda because they provide general information, but that the most valuable knowledge comes from practising Ayurveda, through which one learns how to diagnose and treat people according to their peculiarities. Doctors, he said, need to treat people rather than illnesses; experience provides knowledge of both, whereas texts are limited to the latter. His father tried to address this issue by recording notes in diaries about specific cases. Madhu Bajra Bajracharya showed me these diaries, which are written in Nepāl Bhāṣā, and said they are the only books on Ayurveda that he now consults.</p>
-
-<div style="clear: both;"></div>
-
-<h2 id="the-future-of-the-collection">The future of the collection</h2>
-
-<p>Although the manuscript collection has little practical value for him, Madhu Bajra Bajracharya recognises its importance for preserving the history and heritage of Nepal, and he would like the collection to be properly housed and cared for after his passing. To this end we discussed digitisation initiatives, such as the British Library’s <a href="https://eap.bl.uk/">Endangered Archives Programme</a>. Digitisation may help to safeguard the contents, but one would hope that the manuscripts themselves eventually end up in the care of a professional library that can preserve them for future generations.</p>
-
-<p>The handlist does not mention a manuscript of the <em>Suśrutasaṃhitā</em>, but Madhu Bajra Bajracharya believes there is one in his collection. We therefore hope to return next year, with more time in hand, to unpack the cabinets and search the collection more thoroughly.</p>
-
-<h2 id="web-sources">Web sources</h2>
-
-<ul>
-  <li><a href="https://www.ayurvedainnepal.com/introduction/mana-bajra-bajracharya/">Mana Bajra Bajracharya</a>, Ayurveda in Nepal</li>
-  <li><a href="https://eap.bl.uk/">Endangered Archives Programme</a>, British Library</li>
-  <li><a href="https://nextcloud.computecanada.ca/index.php/s/yfwp8XFRtmnQ8Mr?dir=%2F00%20not%20in%20Biswas%2FKathmandu%20-%20private%20collection">2014 Handlist of manuscripts</a></li>
-</ul>]]></content><author><name>Jason Birch</name></author><category term="Kathmandu" /><category term="Suśrutasaṃhitā" /><category term="Carakasaṃhitā" /><category term="Ayurveda" /><category term="manuscripts" /><summary type="html"><![CDATA[Jason Birch visited the manuscript collection of the ayurvedic doctor Madhu Bajra Bajracharya]]></summary></entry></feed>
+<p>Claude adopts K’s <em>uṣasyante</em> (a transcription error for <em>udhvaṃsyante</em>). The better reading is H’s <em>udhvasyante</em>.</p>]]></content><author><name>Jason Birch</name></author><category term="SuśrutaProject" /><category term="AI" /><category term="Claude" /><summary type="html"><![CDATA[Jason Birch compares Claude’s machine-assisted edition of Sūtrasthāna 6 with his own critical edition]]></summary></entry></feed>
