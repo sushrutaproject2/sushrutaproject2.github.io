@@ -14,6 +14,8 @@ children:
     permalink: https://wujastyk.github.io/SARIT-corpus/
   - title: "Indexes to: Glossary of ... Bṛhattrayī & Āyurvedīya Mahākośa"
     permalink: https://sushrutaproject.github.io/glossaries/
+  - title: "Traces: from the Nepalese version to the vulgate"
+    permalink: /traces/
   - divider: true
   - title: TEI Scholar plugin for editing XML Suśruta Project files
     permalink: https://sushrutaproject.github.io/TEI-scholar-Codium-plugin/
