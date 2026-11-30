@@ -1,4 +1,29 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sushrutaproject2.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sushrutaproject2.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-11-29T22:34:07+00:00</updated><id>https://sushrutaproject2.github.io/feed.xml</id><title type="html">The Compendium of Suśruta in Time and Space</title><subtitle>A project on the history of medicine at the University of Alberta, studying the evolution of the Compendium of Suśruta between the ninth and nineteenth centuries.</subtitle><author><name>Dominik Wujastyk</name></author><entry><title type="html">TEI Author View: Reading and Typing TEI Without the Tags</title><link href="https://sushrutaproject2.github.io/blog/2026/asset-tei-author-view/" rel="alternate" type="text/html" title="TEI Author View: Reading and Typing TEI Without the Tags" /><published>2026-11-29T10:00:00+00:00</published><updated>2026-11-29T10:00:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/asset-tei-author-view</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/asset-tei-author-view/"><![CDATA[<p>This post is one of a series on the items in the <a href="https://sushrutaproject2.github.io/resources/">Assets</a> menu of this website, which I have written together with Claude.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sushrutaproject2.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sushrutaproject2.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-11-30T17:47:57+00:00</updated><id>https://sushrutaproject2.github.io/feed.xml</id><title type="html">The Compendium of Suśruta in Time and Space</title><subtitle>A project on the history of medicine at the University of Alberta, studying the evolution of the Compendium of Suśruta between the ninth and nineteenth centuries.</subtitle><author><name>Dominik Wujastyk</name></author><entry><title type="html">Traces of the Suśrutasaṃhitā: From the Nepalese Version to the Vulgate</title><link href="https://sushrutaproject2.github.io/blog/2026/asset-traces/" rel="alternate" type="text/html" title="Traces of the Suśrutasaṃhitā: From the Nepalese Version to the Vulgate" /><published>2026-11-30T12:00:00+00:00</published><updated>2026-11-30T12:00:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/asset-traces</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/asset-traces/"><![CDATA[<p>This post is one of a series on the items in the <a href="https://sushrutaproject2.github.io/resources/">Assets</a> menu of this website, which I have written together with Claude.</p>
+
+<h2 id="the-idea">The idea</h2>
+
+<p>In 2009 Ben Fry made <a href="https://www.benfry.com/traces/">“The Preservation of Favoured Traces”</a>, a visualization of the six editions of Darwin’s <em>On the Origin of Species</em>. The whole book is drawn in tiny type, and each passage is coloured by the edition in which it first appeared, so that one can watch the text grow from 1859 to 1872.</p>
+
+<p>The Nepalese version of the <em>Suśrutasaṃhitā</em> and the vulgate invite the same treatment. <a href="https://sushrutaproject2.github.io/traces/">Traces of the Suśrutasaṃhitā</a> draws every word of both texts, all 186 adhyāyas, as a small stroke. Black is Nepalese text that the vulgate kept, saffron is text it altered, vermilion is text it added, and grey-blue is Nepalese text it does not have. Pressing Play turns the Nepalese text into the vulgate: the additions grow in and the dropped words fade away.</p>
+
+<p><img src="/assets/img/2026-11-30-traces.png" alt="Traces of the Suśrutasaṃhitā, showing the vulgate state and the magnified text of Nidānasthāna 3" /></p>
+
+<h2 id="what-it-shows">What it shows</h2>
+
+<p>About a third of the vulgate’s words (35%) have no counterpart in the Nepalese version, and nearly a quarter of the Nepalese words (23%) did not survive into the vulgate. The figures vary a great deal between sthānas and adhyāyas, and the table at the foot of the page sorts the adhyāyas by how much was added or dropped.</p>
+
+<ul>
+  <li>Pointing at the strokes shows the words at that place, with their verse number.</li>
+  <li>Clicking opens the passage in a reader below. The reader shows the Nepalese text, the vulgate, or both together as an inline collation.</li>
+</ul>
+
+<h2 id="how-it-was-made">How it was made</h2>
+
+<p>The two texts are the provisional edition of the Nepalese version and the transcription of Y. T. Ācārya’s 1938 edition, both from the <a href="https://github.com/sushrutaproject1/Sushrutasamhita_Saktumiva2">Saktumiva 2 repository</a>. Each adhyāya was aligned letter by letter, after common orthographic variants such as anusvāra and nasals, b and v, and geminates had been made uniform. A passage that the vulgate moved to another place counts as dropped in one place and added in the other. Where the Nepalese edition rests on a single damaged manuscript, a lacuna shows as text added in the vulgate.</p>
+
+<p>The scripts and a description of the method are published with the page, in the <a href="https://sushrutaproject2.github.io/traces/build/README.md">build README</a>. The page will be rebuilt as the edition advances, and later witnesses can be added as further stages between the two versions.</p>
+
+<p>I specified the visualization, and it was vibe-coded by Claude Opus 5.5 at the end of November 2026.</p>]]></content><author><name>Dominik Wujastyk</name></author><category term="SuśrutaProject" /><category term="assets" /><category term="visualization" /><category term="NepaleseVersion" /><category term="Claude" /><summary type="html"><![CDATA[An animated view of every word of the Nepalese version and the vulgate of the Suśrutasaṃhitā, showing what the vulgate kept, altered, added and dropped]]></summary></entry><entry><title type="html">TEI Author View: Reading and Typing TEI Without the Tags</title><link href="https://sushrutaproject2.github.io/blog/2026/asset-tei-author-view/" rel="alternate" type="text/html" title="TEI Author View: Reading and Typing TEI Without the Tags" /><published>2026-11-29T10:00:00+00:00</published><updated>2026-11-29T10:00:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/asset-tei-author-view</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/asset-tei-author-view/"><![CDATA[<p>This post is one of a series on the items in the <a href="https://sushrutaproject2.github.io/resources/">Assets</a> menu of this website, which I have written together with Claude.</p>
 
 <h2 id="the-problem">The problem</h2>
 
@@ -275,104 +300,4 @@ The underlying files are at <a href="https://github.com/wujastyk/bibliographies"
 
 <ul>
   <li><a href="https://en.wikipedia.org/wiki/Sa%E1%B9%83%C5%9Bodhana_Ma%E1%B9%87%E1%B8%8Dala">Saṃśodhana Maṇḍala</a>, Wikipedia</li>
-</ul>]]></content><author><name>Dominik Wujastyk</name></author><category term="Kathmandu" /><category term="Nepal" /><category term="manuscripts" /><category term="libraries" /><category term="digitization" /><summary type="html"><![CDATA[Meeting Mahesh Raj Pant, director of the Saṃśodhana Maṇḍala, and seeing his library and manuscript collection]]></summary></entry><entry><title type="html">An Update to the Blog Post “Experiments with Claude” (17 July 2026)</title><link href="https://sushrutaproject2.github.io/blog/2026/Claude-experiments-update/" rel="alternate" type="text/html" title="An Update to the Blog Post “Experiments with Claude” (17 July 2026)" /><published>2026-11-04T00:00:00+00:00</published><updated>2026-11-04T00:00:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/Claude-experiments-update</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/Claude-experiments-update/"><![CDATA[<p>On 17 July 2026, Dominik Wujastyk posted <a href="https://sushrutaproject2.github.io/blog/2026/Claude-experiments/">Experiments with Claude</a> on the Project’s blog,
-reporting the preliminary results of an experiment in using Claude to edit <em>Suśrutasaṃhitā</em>,
-Sūtrasthāna 6 (<em>Ṛtucaryā</em>). He asked Claude to study 23 chapters critically edited by the Suśruta
-team, alongside the witnesses on which they are based, to derive a set of rules or patterns capturing their editorial practices, and then to apply those rules to Saktumiva’s mechanical collation of chapter 1.6. The results were posted <a href="https://sushrutaproject1.github.io/Sushrutasamhita_Saktumiva2/Claude/provisional-edition_sutrasthana-06_machine-assisted.xml">here</a>.</p>
-
-<p>Since then, Jason Birch has critically edited chapter 1.6 on <em>ṛtucaryā</em> without consulting Claude’s
-edition. He has recently compared his draft edition of the first 20 passages with Claude’s and offers the following general observations.</p>
-
-<ol>
-  <li>
-    <p>Claude improved on Saktumiva’s mechanical collation of the witnesses by adopting K in more instances where the witnesses differ. In at least one instance, it correctly chose a reading of K that was the <em>lectio difficilior</em> and wrote a footnote explaining why the reading is plausible.</p>
-  </li>
-  <li>
-    <p>Claude’s edition was limited by its inability to check the draft transcripts against the manuscripts. This might be possible in the future if Claude is given access to the manuscript images. Many of the defects in Claude’s edition resulted from mistakes in the draft transcripts; examples are given in the detailed comments below.</p>
-  </li>
-  <li>
-    <p>Claude often uncritically favoured K (perhaps because it was told that K is the most important witness). As a result, it adopted incorrect readings of K. In quite a few instances, these incorrect readings were errors in the draft transcript, which Claude failed to identify. For example, it adopted <em>triṃśatmuhūrttam</em> (instead of <em>triṃśanmuhūrttam</em>), <em>evauṣadhyau grīṣmaniḥsārā … bhavaty</em> (instead of <em>evauṣadhyo grīṣme … bhavanty</em>) and <em>śleṣmikāṇāṃ</em> (instead of <em>ślaiṣmikāṇān</em>). Further instances are noted below.</p>
-  </li>
-  <li>
-    <p>Claude included an additional passage in K that is not part of the original work and is marked as
-an insertion in the TEI code of the draft transcript. This passage does not fit the syntax of the sentence into which it was inserted. It is a clear example of Claude uncritically accepting the reading of K.</p>
-  </li>
-  <li>
-    <p>Other problems include incorrect word division (e.g., <em>dvimāsike naivaṃ</em> instead of <em>dvimāsikenaivaṃ</em>), unnecessary footnotes, and incorrect punctuation of the edited text (although punctuation may not have been explicitly mentioned in the prompt).</p>
-  </li>
-</ol>
-
-<p>The section “Significant differences” below gives concrete examples for each case.</p>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p>It is clear that Claude has something to offer; its edition was better than Saktumiva’s mechanical collation. When it can do OCR of the manuscripts, it may improve further on its current edition. Nonetheless, its present effort resembles that of Housman’s donkey-editor, who, stuck between two bundles of hay, escapes the paralysis by uncritically choosing one bundle, arbitrarily called the “best,” which in this case was the oldest manuscript, K <a class="citation" href="#hous-1937">(Housman, 1937, p. xxxi)</a>.</p>
-
-<h3 id="references">References</h3>
-
-<ol class="bibliography"><li><div class="bib-entry">
-  <div class="bib-ref"><span id="hous-1937">Housman, A. E. (1937). <i>M. Manilii Astronomicon Liber Primus</i>. Cambridge University Press.</span></div>
-  <div class="bib-links"><a href="https://n2t.net/ark:/13960/t44r5sp1k">ARK</a>
-    <details><summary>BibTeX</summary><pre>@book{hous-1937,
-  creationdate = {2026-11-04T15:46:44},
-  author = {Housman, A. E.},
-  modificationdate = {2026-11-04T15:52:31},
-  title = {M. Manilii Astronomicon Liber Primus},
-  year = {1937},
-  address = {London},
-  publisher = {Cambridge University Press},
-  eprint = {ark:/13960/t44r5sp1k},
-  eprinttype = {ark}
-}
-</pre></details>
-  </div>
-</div>
-</li></ol>
-
-<h1 id="significant-differences-in-16120">Significant differences in 1.6.1–20</h1>
-
-<p>Significant differences between Claude’s and Birch’s editions of 1.6.1–20 are listed below.</p>
-
-<h3 id="163">1.6.3</h3>
-
-<p>Claude and Birch both adopt <em>saṅkalayati</em> and both write footnotes on this sentence, which is a <em>nirukti</em> of <em>kāla</em>. Claude’s footnote simply points out that K preserves the correct form <em>saṅkalayati</em> (as opposed to <em>saṅkālayati</em> in N and H). Birch considered this obvious and instead commented in his footnote on Ḍalhaṇa’s understanding of <em>kāla</em>.</p>
-
-<h3 id="165">1.6.5</h3>
-
-<p>Claude adopts <em>triṃśatmuhūrttam</em>, which is incorrect sandhi. K and N actually read <em>triṃśanmuhūrttam</em>, but the draft transcripts used by Claude had <em>triṃśatmuhūrttam</em> for these witnesses.</p>
-
-<h3 id="167">1.6.7</h3>
-
-<p>Claude did not insert an avagraha in <em>āpyāyate ’rkaḥ</em>. Claude and Birch both accept <em>balavattarā</em>, the reading of K<sup>pc</sup> and H, which is the <em>lectio difficilior</em>, and Claude adds a footnote explaining why this reading is plausible. Further on, however, Claude adopts <em>uttarottaraś ca</em>, K’s reading in the draft transcript, which does not make sense. In fact, K, H and the vulgate read <em>uttarottarañ ca</em>.</p>
-
-<h3 id="169">1.6.9</h3>
-
-<p>Claude adopts <em>varṣasaṃvatsaraḥ</em>, the reading of K<sup>pc</sup> in the draft transcript, which is unsatisfactory. K<sup>pc</sup> actually reads <em>varṣaḥ saṃvatsaraḥ</em>, which is better.</p>
-
-<h3 id="1610">1.6.10</h3>
-
-<p>Claude reads <em>dvimāsike naivaṃ</em> instead of <em>dvimāsikenaivaṃ</em>, an incorrect word division. Further on, Claude adopts <em>sa vidāhāt</em>, the reading of K, H and N, even though these witnesses have a plural verb. Birch adopts the vulgate reading <em>vidāhāt</em>, which is better.</p>
-
-<h3 id="1611">1.6.11</h3>
-
-<p>Claude incorrectly includes the passage <em>tatra … uttarāyaṇe</em>, which was added to K and breaks the syntax of the original sentence. Claude states in a footnote that the passage was added by a later hand, an observation probably based on the transcriber’s TEI markup rather than on direct examination of the manuscript. Further on, Claude adopts <em>evauṣadhyau grīṣmaniḥsārā … bhavaty</em>, K’s reading in the draft transcript, but K and H in fact read <em>evauṣadhyo grīṣme … bhavanty</em>, the correct reading, which Birch adopts. Claude’s footnote points out the problem with the singular verb, but explains that it understands <em>evauṣadhyau</em> as a dual subject.</p>
-
-<h3 id="1613">1.6.13</h3>
-
-<p>Claude adopts <em>śleṣmikāṇāṃ</em>, an incorrect transcription of K, which (like N and the vulgate) reads <em>ślaiṣmikāṇān</em>. Claude also adopts <em>sañcayaprakopaśamā</em>, a reading wrongly attributed to K in the draft transcript, and then writes a footnote stating that the correct reading, <em>sañcayaprakopopaśamā</em>, is found in H and N. In fact, K has the same reading as H and N.</p>
-
-<h3 id="1614">1.6.14</h3>
-
-<p>Claude adopts <em>haimanam</em>, the reading of K, and then writes an unnecessary footnote noting that H and N read <em>hemantam</em> and <em>hemanam</em> respectively.</p>
-
-<h3 id="1615">1.6.15</h3>
-
-<p>Claude adopts <em>tūpayayujyamānāḥ</em>, an incorrect reading of K, but then states in a footnote that this reading is incorrect. The error is in the draft transcript of K. Birch corrected the transcript and adopted <em>tūpayujyamānāḥ</em>, the reading of K, N and H.</p>
-
-<h3 id="1616">1.6.16</h3>
-
-<p>Claude adopts <em>tāsām</em>, the correct reading of K, and writes an unnecessary footnote explaining why.</p>
-
-<h3 id="1619">1.6.19</h3>
-
-<p>Claude adopts K’s <em>uṣasyante</em> (a transcription error for <em>udhvaṃsyante</em>). The better reading is H’s <em>udhvasyante</em>.</p>]]></content><author><name>Jason Birch</name></author><category term="SuśrutaProject" /><category term="AI" /><category term="Claude" /><summary type="html"><![CDATA[Jason Birch compares Claude’s machine-assisted edition of Sūtrasthāna 6 with his own critical edition]]></summary></entry></feed>
+</ul>]]></content><author><name>Dominik Wujastyk</name></author><category term="Kathmandu" /><category term="Nepal" /><category term="manuscripts" /><category term="libraries" /><category term="digitization" /><summary type="html"><![CDATA[Meeting Mahesh Raj Pant, director of the Saṃśodhana Maṇḍala, and seeing his library and manuscript collection]]></summary></entry></feed>

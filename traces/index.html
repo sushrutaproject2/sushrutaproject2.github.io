@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traces of the Suśrutasaṃhitā</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  scholarly work: a collation made visible, quiet and exact
+   IDEA   a rubricated manuscript: black ink for the Nepalese text, vermilion for what the vulgate added
+   PICTURE the whole Suśrutasaṃhitā as tiny word-strokes in columns, reflowing from the Nepalese version to the vulgate
+   COLOUR white or night ground, ink, vermilion (added), saffron (altered), slate (dropped)
+   TYPE   Literata for title and Sanskrit, Inter for labels
+   LAYOUT title and figures across the top, the text-field full width, reader and chapter table below; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14131a);--ink:light-dark(#1b1a24,#ece8df);--mut:light-dark(#5f5d6b,#a9a5b3);--rule:light-dark(#e4e2ea,#2c2a35);--panel:light-dark(#f6f5f8,#1c1b23);--add:light-dark(#d9381a,#ff6b45);--chg:light-dark(#c98400,#f2b237);--drop:light-dark(#7f8ea6,#8796ad);--sans:Inter,system-ui,sans-serif;--serif:Literata,Georgia,serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+.back{font-size:14px;color:var(--mut);margin:0 0 14px}
+.back a{color:inherit}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1400px;margin:0 auto}
+h1{font:600 clamp(30px,4.2vw,48px)/1.05 var(--serif);letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+h2{font:600 clamp(22px,2.6vw,30px)/1.15 var(--serif);letter-spacing:-.01em;margin:0 0 8px;text-wrap:balance}
+.lede{font-size:17px;max-width:62ch;margin:0 0 18px}
+.lede b{font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:4px 18px;margin:0 0 18px;padding:12px 0;border-block:1px solid var(--rule)}
+.figs div{display:flex;flex-direction:column}
+.figs b{font:600 clamp(22px,2.4vw,28px)/1.1 var(--serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.figs span{font-size:13px;color:var(--mut)}
+.k-ink{color:var(--ink)}.k-add{color:var(--add)}.k-chg{color:var(--chg)}.k-drop{color:var(--drop)}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:12px}
+.stage{flex:1 1 380px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px}
+.stage .end{font-size:14px;line-height:1.25;color:var(--mut);transition:color .2s}
+.stage .end.on{color:var(--ink);font-weight:600}
+.stage .end small{display:block;font-weight:400;font-size:13px;color:var(--mut)}
+.stage .end:last-child{text-align:right}
+button,select{font:500 15px var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover,select:hover{border-color:var(--mut)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--add);outline-offset:2px}
+#play{min-width:96px;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--ink),var(--add))}
+input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--ink),var(--add))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-8px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
+label.chk{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px;cursor:pointer}
+label.chk input{width:18px;height:18px;accent-color:var(--drop)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin:0 0 10px}
+.legend i{display:inline-block;width:18px;height:6px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.fig{position:relative;height:clamp(460px,70vh,780px);border-top:1px solid var(--rule)}
+.fig canvas{position:absolute;inset:0;width:100%;height:100%}
+#msg{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px}
+#lens{position:fixed;z-index:5;pointer-events:none;max-width:min(440px,92vw);background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:10px 12px;box-shadow:0 6px 24px rgb(0 0 0/.14);font:15px/1.5 var(--serif);display:none}
+#lens .ref{font:500 13px var(--sans);color:var(--mut);margin-bottom:4px}
+#lens .hit{outline:2px solid var(--ink);outline-offset:1px;border-radius:2px}
+.hint{font-size:13px;color:var(--mut);margin:8px 0 0}
+.rd{background:var(--panel)}
+.rdhead{display:flex;flex-wrap:wrap;align-items:end;gap:10px 16px;margin-bottom:14px}
+.rdhead h2{flex:1 1 100%;margin:0}
+.rdhead h2 small{display:block;font:400 14px var(--sans);color:var(--mut);margin-top:4px}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.seg button{border:0;border-radius:0;background:transparent}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#chap{max-width:100%}
+.text{font:17px/1.75 var(--serif);max-width:820px;height:min(70vh,640px);overflow-y:auto;background:var(--bg);border:1px solid var(--rule);border-radius:10px;padding:14px 18px 14px 0}
+.u{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:0 14px;padding:3px 0;scroll-margin-top:10px}
+.u>a{font:400 12px/2.4 var(--sans);color:var(--mut);text-align:right;font-variant-numeric:tabular-nums;text-decoration:none;overflow-wrap:anywhere}
+.u.ne>a{color:var(--drop)}
+.u.flash{background:color-mix(in srgb,var(--chg) 14%,transparent)}
+.w-a{color:var(--add)}
+.w-c{color:var(--chg)}
+.w-d{color:var(--drop);text-decoration:line-through;text-decoration-thickness:1px}
+.m-ne .w-d{text-decoration:underline wavy var(--drop);text-underline-offset:4px;color:inherit}
+.m-ne .w-c{color:inherit;text-decoration:underline var(--chg) 2px;text-underline-offset:4px}
+.was{color:var(--drop);text-decoration:line-through;text-decoration-thickness:1px;font-size:.92em}
+.tbl{max-height:520px;overflow:auto;border:1px solid var(--rule);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{position:sticky;top:0;background:var(--bg);text-align:left;font-weight:600;padding:8px 10px;border-bottom:1px solid var(--rule);white-space:nowrap}
+td{padding:5px 10px;border-bottom:1px solid var(--rule);vertical-align:middle}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.nm{font-family:var(--serif);overflow-wrap:anywhere}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--panel)}
+.bar{display:flex;height:10px;width:200px;max-width:28vw}
+.bar i{display:block;height:100%}
+.notes{max-width:76ch}
+.notes p,.notes li{font-size:15px}
+.notes code{font-size:13px;overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 40px}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.u{grid-template-columns:4.6em minmax(0,1fr);gap:0 8px}.text{padding-right:10px}.bar{width:90px}.hide-s{display:none}.stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stage input{grid-column:1/-1;grid-row:2}}
+@media(prefers-reduced-motion:reduce){.stage .end{transition:none}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<p class="back"><a href="/">The Compendium of Suśruta in Time and Space</a> › <a href="/resources/">Assets</a></p>
+<h1>Traces of the Suśrutasaṃhitā</h1>
+<p class="lede" id="lede">How the Nepalese version of the <i>Suśrutasaṃhitā</i> became the vulgate: every word of both texts, drawn as a small stroke and coloured by where it comes from.</p>
+<div class="figs" id="figs"></div>
+<div class="ctl">
+  <button id="play" type="button">Play ▸</button>
+  <div class="stage">
+    <span class="end" id="e0">Nepalese version<small>MSS from 878 CE</small></span>
+    <input type="range" id="t" min="0" max="1000" value="1000" aria-label="From the Nepalese version to the vulgate">
+    <span class="end" id="e1">Vulgate<small>ed. Ācārya 1938</small></span>
+  </div>
+  <label class="chk"><input type="checkbox" id="ghost"> Keep dropped words visible</label>
+</div>
+<div class="legend">
+  <span><i style="background:var(--ink)"></i>Nepalese text kept</span>
+  <span><i style="background:var(--chg)"></i>altered in the vulgate</span>
+  <span><i style="background:var(--add)"></i>added in the vulgate</span>
+  <span><i style="background:var(--drop)"></i>Nepalese, not in the vulgate</span>
+</div>
+</div></header>
+
+<section class="fig" id="fig" aria-label="The whole text as word strokes, by sthāna and adhyāya">
+  <canvas id="cv"></canvas>
+  <div id="msg">Loading the text…</div>
+</section>
+<div class="band" style="padding-block:6px 0"><div class="wrap"><p class="hint">Each stroke is one word; each thin gap starts a new adhyāya. Point at the strokes to read them; click to open the passage below.</p></div></div>
+<div id="lens"></div>
+
+<section class="band rd" id="reader"><div class="wrap">
+  <div class="rdhead">
+    <h2 id="rdt">Reading</h2>
+    <select id="chap" aria-label="Chapter"></select>
+    <button type="button" id="prev" aria-label="Previous chapter">‹</button>
+    <button type="button" id="next" aria-label="Next chapter">›</button>
+    <div class="seg" role="group" aria-label="Text shown">
+      <button type="button" data-m="ne">Nepalese</button>
+      <button type="button" data-m="both" aria-pressed="true">Both</button>
+      <button type="button" data-m="v">Vulgate</button>
+    </div>
+  </div>
+  <div class="text" id="text"></div>
+  <p class="hint" id="rdhint"></p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="rdhead"><h2 style="margin:0">Chapter by chapter</h2>
+    <select id="sort" aria-label="Order"><option value="o">Text order</option><option value="a">Most added</option><option value="d">Most dropped</option><option value="s">Most stable</option></select>
+  </div>
+  <div class="tbl"><table><thead><tr><th>Adhyāya</th><th class="hide-s">Name</th><th class="n">Nep.</th><th class="n">Vulg.</th><th class="n">Added</th><th class="n">Dropped</th><th>Words</th></tr></thead><tbody id="tb"></tbody></table></div>
+</div></section>
+
+<section class="band rd"><div class="wrap two">
+  <div class="notes"><h2>How it was made</h2>
+  <p>The model is Ben Fry’s <a href="https://www.benfry.com/traces/">“The Preservation of Favoured Traces”</a>, which follows Darwin’s text through six editions. Here there are two states so far: the Nepalese version as edited by the Suśruta Project and the vulgate as printed by Y. T. Ācārya in 1938.</p>
+  <p>Both texts were read from the Saktumiva 2 repository (<code>provisional-edition_*_new.xml</code> and <code>0?-*-vulgate-1938*.xml</code>, as of 30 November 2026). Apparatus, notes, labels, headings and editorial references such as “[cf. 1938 ed. 1.1.1]” were left out. The scripts and a description of the method are published with the page (<a href="build/README.md">README</a>, <a href="build/extract.py">extract.py</a>, <a href="build/titles.py">titles.py</a>, <a href="build/align.py">align.py</a>).</p>
+  <p>Each adhyāya was aligned letter by letter as one string, so differences in verse numbering and word division do not matter. Before alignment the letters were normalised: anusvāra and nasal before a consonant, b/v, geminates (rmm, ddh, tt), sibilant doubling after visarga, avagraha, daṇḍas and numbers.</p></div>
+  <div class="notes"><h2>Reading the colours</h2>
+  <ul>
+  <li>A vulgate word is <b class="k-ink">kept</b> when all its letters stand in the Nepalese text, <b class="k-chg">altered</b> when at least half do, and <b class="k-add">added</b> otherwise.</li>
+  <li>A Nepalese word is <b class="k-drop">dropped</b> when fewer than half its letters survive into the vulgate.</li>
+  <li>A passage moved to another place counts as dropped in one place and added in the other.</li>
+  <li>The Nepalese edition is provisional. Where it rests on one damaged manuscript, a lacuna shows as text added in the vulgate.</li>
+  </ul></div>
+</div></section>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const STH={1:"Sūtrasthāna",2:"Nidānasthāna",3:"Śārīrasthāna",4:"Cikitsāsthāna",5:"Kalpasthāna",6:"Uttaratantra"};
+const AB={1:"Sū.",2:"Ni.",3:"Śā.",4:"Ci.",5:"Ka.",6:"Utt."};
+const TC={k:0,c:1,a:2,d:3};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n.toLocaleString("en-US");
+const pct=(a,b)=>b?Math.round(100*a/b):0;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let D,N=0,typ,neL,vL,chOf,itV,itN,chStart=[],chEnd=[],stats=[];
+let t=1,ghost=false,mode="both",cur=0;
+const cv=$("#cv"),fig=$("#fig"),ctx=cv.getContext("2d");
+let X,Y,Wd,lay={cw:1,lh:3,colW:54,gap:12,top:22,cols:0};
+
+function prep(d){
+  D=d;const ch=d.chapters;N=ch.reduce((s,c)=>s+c.items.length,0);
+  typ=new Uint8Array(N);neL=new Float32Array(N);vL=new Float32Array(N);chOf=new Uint16Array(N);itV=new Array(N);itN=new Array(N);
+  X=new Float32Array(N);Y=new Float32Array(N);Wd=new Float32Array(N);
+  let i=0;
+  ch.forEach((c,ci)=>{chStart[ci]=i;const s={k:0,c:0,a:0,d:0};
+    for(const r of c.items){const ne=r[2]===1?r[1]:r[2];typ[i]=TC[r[0]];itV[i]=r[1];itN[i]=ne;
+      vL[i]=[...r[1]].length;neL[i]=[...ne].length;chOf[i]=ci;s[r[0]]++;i++}
+    chEnd[ci]=i;s.ne=c.neWords;s.v=c.vWords;stats[ci]=s});
+}
+
+function widthAt(i,tt){const k=typ[i];
+  if(k===2)return vL[i]*tt;
+  if(k===3)return ghost?neL[i]:neL[i]*(1-tt);
+  return neL[i]+(vL[i]-neL[i])*tt}
+
+function flow(tt,cw,write){
+  const {lh,colW,gap,top}=lay,H=cv.clientHeight-top-4,lines=Math.max(4,Math.floor(H/lh)),sp=cw*1.1;
+  let col=0,line=0,x=0,prevS=0;
+  for(let ci=0;ci<D.chapters.length;ci++){
+    const s=D.chapters[ci].s;
+    if(ci>0){if(s!==prevS){col++;line=0;x=0}else{if(x>0){line++;x=0}line++;if(line>=lines){col++;line=0}}}
+    prevS=s;
+    for(let i=chStart[ci];i<chEnd[ci];i++){
+      const w=widthAt(i,tt)*cw;
+      if(w<=0.001){if(write){Wd[i]=0;X[i]=col*(colW+gap)+x;Y[i]=top+line*lh}continue}
+      if(x>0&&x+w>colW){line++;x=0;if(line>=lines){col++;line=0}}
+      if(write){X[i]=col*(colW+gap)+x;Y[i]=top+line*lh;Wd[i]=Math.min(w,colW)}
+      x+=w+sp*Math.min(1,widthAt(i,tt)/2);
+    }
+  }
+  return col+1;
+}
+
+function fit(){
+  const W=cv.clientWidth;lay.colW=W<520?40:W>1300?58:52;lay.gap=W<520?8:12;
+  lay.cols=Math.max(3,Math.floor((W+lay.gap)/(lay.colW+lay.gap)));
+  let lo=0.005,hi=4;
+  for(let k=0;k<26;k++){const m=(lo+hi)/2;
+    const need=Math.max(flow(0,m,false),flow(1,m,false),ghost?flow(1,m,false):0);
+    if(need<=lay.cols)lo=m;else hi=m}
+  lay.cw=lo;
+  const used=Math.max(flow(0,lo,false),flow(1,lo,false));
+  lay.x0=Math.max(0,(W-(used*(lay.colW+lay.gap)-lay.gap))/2);
+}
+
+function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
+function rgb(c){const e=document.createElement("i");e.style.color=c;document.body.appendChild(e);const m=getComputedStyle(e).color.match(/[\d.]+/g).map(Number);e.remove();return m}
+let C={};
+function colours(){C={ink:rgb(css("--ink")),add:rgb(css("--add")),chg:rgb(css("--chg")),drop:rgb(css("--drop")),mut:css("--mut")||"#888",bg:rgb(css("--bg"))}}
+const mix=(a,b,f)=>`rgb(${a.slice(0,3).map((v,j)=>Math.round(v+(b[j]-v)*f)).join(",")})`;
+
+function draw(){
+  if(!D)return;
+  const dpr=devicePixelRatio||1,W=cv.clientWidth,H=cv.clientHeight;
+  if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
+  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+  flow(t,lay.cw,true);
+  const x0=lay.x0,bh=lay.lh-1;
+  const fills=[mix(C.ink,C.ink,0),mix(C.ink,C.chg,t),mix(C.add,C.add,0),ghost?mix(C.ink,C.drop,t):mix(C.ink,C.drop,Math.min(1,t*1.6))];
+  for(let k=0;k<4;k++){ctx.fillStyle=fills[k];if(k===3&&ghost)ctx.globalAlpha=1-0.45*t;
+    for(let i=0;i<N;i++)if(typ[i]===k&&Wd[i]>0)ctx.fillRect(x0+X[i],Y[i],Math.max(Wd[i],0.6),bh);
+    ctx.globalAlpha=1}
+  // sthāna labels and adhyāya ticks
+  ctx.font="500 12px Inter,system-ui,sans-serif";ctx.fillStyle=C.mut;ctx.textBaseline="top";
+  const starts=[];let prevS=0;
+  D.chapters.forEach((c,ci)=>{if(c.s===prevS)return;let i=chStart[ci];while(i<chEnd[ci]&&Wd[i]===0)i++;if(i<chEnd[ci]){starts.push([c.s,x0+X[i]]);prevS=c.s}});
+  starts.forEach(([s,lx],k)=>{const room=(k+1<starts.length?starts[k+1][1]:W)-lx-6;
+    const lab=ctx.measureText(STH[s]).width<=room?STH[s]:AB[s];ctx.fillText(lab,lx,3)});
+}
+
+let hov=-1;
+function hit(mx,my){const x=mx-lay.x0;let best=-1;
+  for(let i=0;i<N;i++){if(Wd[i]<=0)continue;const y=Y[i];if(my<y-1||my>y+lay.lh)continue;if(x>=X[i]-0.6&&x<=X[i]+Wd[i]+0.6){best=i;break}}
+  return best}
+function wordHTML(i,m){const k=typ[i],v=esc(itV[i]),n=esc(itN[i]);
+  if(m==="ne"){if(k===2)return"";return k===3?`<span class="w-d">${n}</span>`:k===1?`<span class="w-c" title="vulgate: ${v}">${n}</span>`:n}
+  if(m==="v"){if(k===3)return"";return k===2?`<span class="w-a">${v}</span>`:k===1?`<span class="w-c" title="Nepalese: ${n}">${v}</span>`:v}
+  if(k===3)return`<span class="w-d">${n}</span>`;if(k===2)return`<span class="w-a">${v}</span>`;
+  if(k===1)return n?`<span class="was">${n}</span> <span class="w-c">${v}</span>`:`<span class="w-c">${v}</span>`;return v}
+function lens(i,ex,ey){const L=$("#lens");if(i<0){L.style.display="none";return}
+  const ci=chOf[i],c=D.chapters[ci],a=Math.max(chStart[ci],i-10),b=Math.min(chEnd[ci],i+14);
+  const ws=[];for(let j=a;j<b;j++){const h=wordHTML(j,"both");if(h)ws.push(j===i?`<span class="hit">${h}</span>`:h)}
+  const uid=c.units[D.chapters[ci].items[i-chStart[ci]][3]];
+  L.innerHTML=`<div class="ref">${AB[c.s]} ${c.a} · ${esc(c.t||"")} · ${esc(uid)}</div>${a>chStart[ci]?"… ":""}${ws.join(" ")}${b<chEnd[ci]?" …":""}`;
+  L.style.display="block";const r=L.getBoundingClientRect();
+  let lx=ex+16,ly=ey+18;if(lx+r.width>innerWidth-8)lx=Math.max(8,ex-r.width-16);if(ly+r.height>innerHeight-8)ly=Math.max(8,ey-r.height-14);
+  L.style.left=lx+"px";L.style.top=ly+"px"}
+cv.addEventListener("pointermove",e=>{if(!D)return;const r=cv.getBoundingClientRect();hov=hit(e.clientX-r.left,e.clientY-r.top);lens(hov,e.clientX,e.clientY)});
+cv.addEventListener("pointerleave",()=>lens(-1));
+cv.addEventListener("click",e=>{if(!D)return;const r=cv.getBoundingClientRect();const i=hit(e.clientX-r.left,e.clientY-r.top);if(i<0)return;
+  const ci=chOf[i];openChap(ci,D.chapters[ci].units[D.chapters[ci].items[i-chStart[ci]][3]]);$("#reader").scrollIntoView({behavior:reduce?"auto":"smooth"})});
+
+// stage control
+const rng=$("#t");
+function setT(v){t=v;rng.value=Math.round(v*1000);$("#e0").classList.toggle("on",t<0.5);$("#e1").classList.toggle("on",t>=0.5);$("#play").textContent=t>=0.5?"◂ Rewind":"Play ▸";draw()}
+rng.addEventListener("input",()=>{anim=null;setT(rng.value/1000)});
+let anim=null;
+$("#play").addEventListener("click",()=>{const to=t>=0.5?0:1;if(reduce){setT(to);return}
+  const from=t,t0=performance.now(),dur=3200*Math.abs(to-from)+200;anim={};const me=anim;
+  const step=now=>{if(anim!==me)return;const f=Math.min(1,(now-t0)/dur),e=f<.5?2*f*f:1-((-2*f+2)**2)/2;setT(from+(to-from)*e);if(f<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+$("#ghost").addEventListener("change",e=>{ghost=e.target.checked;fit();draw()});
+
+// reader
+function chapLabel(c){return`${STH[c.s]} ${c.a}`}
+function openChap(ci,uid){cur=ci;$("#chap").value=ci;renderText(uid)}
+function renderText(uid){
+  const c=D.chapters[cur],s=stats[cur];
+  $("#rdt").innerHTML=`${esc(chapLabel(c))}${c.t?`, <i>${esc(c.t)}</i>`:""}<small>${fmt(s.ne)} Nepalese words, ${fmt(s.v)} vulgate words · ${pct(s.a,s.k+s.c+s.a)}% of the vulgate added, ${pct(s.d,s.ne)}% of the Nepalese dropped</small>`;
+  const vids=new Set(c.items.filter(r=>r[0]!=="d").map(r=>r[3]));
+  const out=[];let curU=-1,buf=[],neOnly=false;
+  const flush=()=>{if(buf.length){const id=c.units[curU];out.push(`<div class="u${neOnly?" ne":""}" id="u-${esc(id)}"><a title="${neOnly?"Nepalese unit":"vulgate unit"}">${esc(id.replace(/^SS\./,""))}</a><div>${buf.join(" ")}</div></div>`)}buf=[]};
+  c.items.forEach((r,j)=>{const i=chStart[cur]+j,isD=r[0]==="d";let u=r[3];
+    if(isD&&vids.has(u)&&curU>=0&&!neOnly)u=curU;
+    const nOnly=isD&&!vids.has(r[3]);
+    if(u!==curU&&(!isD||nOnly||curU<0)){flush();curU=u;neOnly=nOnly}
+    const h=wordHTML(i,mode);if(h)buf.push(h)});
+  flush();
+  const tx=$("#text");tx.className="text m-"+mode;tx.innerHTML=out.join("")||"<p>No text.</p>";
+  $("#rdhint").textContent=mode==="both"?"Struck grey: Nepalese words the vulgate lacks or alters; vermilion: added; saffron: the vulgate’s altered form. Numbers are verse ids; grey-blue ids are units found only in the Nepalese edition.":mode==="ne"?"The Nepalese text. Wavy underline: dropped in the vulgate; saffron underline: altered (hover for the vulgate reading).":"The vulgate text. Vermilion: added; saffron: altered (hover for the Nepalese reading).";
+  if(uid){const el=document.getElementById("u-"+uid);if(el){tx.scrollTop=el.offsetTop-tx.offsetTop-8;el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)}}else tx.scrollTop=0;
+}
+$("#chap").addEventListener("change",e=>openChap(+e.target.value));
+$("#prev").addEventListener("click",()=>openChap(Math.max(0,cur-1)));
+$("#next").addEventListener("click",()=>openChap(Math.min(D.chapters.length-1,cur+1)));
+document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{mode=b.dataset.m;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderText()}));
+
+// table
+function table(){
+  const ord=$("#sort").value,ix=D.chapters.map((_,i)=>i);
+  const add=i=>stats[i].a/Math.max(1,stats[i].k+stats[i].c+stats[i].a),drp=i=>stats[i].d/Math.max(1,stats[i].ne);
+  if(ord==="a")ix.sort((a,b)=>add(b)-add(a));if(ord==="d")ix.sort((a,b)=>drp(b)-drp(a));if(ord==="s")ix.sort((a,b)=>(add(a)+drp(a))-(add(b)+drp(b)));
+  const mx=Math.max(...stats.map(s=>s.d+s.k+s.c+s.a));
+  $("#tb").innerHTML=ix.map(i=>{const c=D.chapters[i],s=stats[i],f=v=>(100*v/mx).toFixed(2)+"%";
+    return`<tr data-i="${i}"><td style="white-space:nowrap">${AB[c.s]} ${c.a}</td><td class="nm hide-s">${esc(c.t||"")}</td><td class="n">${fmt(s.ne)}</td><td class="n">${fmt(s.v)}</td><td class="n">${pct(s.a,s.k+s.c+s.a)}%</td><td class="n">${pct(s.d,s.ne)}%</td><td><div class="bar"><i style="width:${f(s.k)};background:var(--ink)"></i><i style="width:${f(s.c)};background:var(--chg)"></i><i style="width:${f(s.a)};background:var(--add)"></i><i style="width:${f(s.d)};background:var(--drop);opacity:.6"></i></div></td></tr>`}).join("")}
+$("#sort").addEventListener("change",table);
+$("#tb").addEventListener("click",e=>{const tr=e.target.closest("tr");if(!tr)return;openChap(+tr.dataset.i);$("#reader").scrollIntoView({behavior:reduce?"auto":"smooth"})});
+
+function head(){
+  const T={k:0,c:0,a:0,d:0,ne:0,v:0};stats.forEach(s=>{for(const k in T)T[k]+=s[k]});
+  const vW=T.k+T.c+T.a,neW=T.k+T.c+T.d;
+  $("#lede").innerHTML=`About <b class="k-add">${pct(T.a,vW)}%</b> of the vulgate’s words have no counterpart in the Nepalese version, and <b class="k-drop">${pct(T.d,neW)}%</b> of the Nepalese words did not survive into it. Press play to watch the Nepalese text turn into the vulgate.`;
+  $("#figs").innerHTML=[[fmt(D.chapters.length),"adhyāyas compared"],[fmt(neW),"words, Nepalese version"],[fmt(vW),"words, vulgate"],[fmt(T.k),"vulgate words kept","k-ink"],[fmt(T.c),"altered","k-chg"],[fmt(T.a),"added","k-add"],[fmt(T.d),"Nepalese words dropped","k-drop"]].map(([n,l,k])=>`<div><b class="${k||""}">${n}</b><span>${l}</span></div>`).join("");
+  $("#chap").innerHTML=[1,2,3,4,5,6].map(s=>`<optgroup label="${STH[s]}">${D.chapters.map((c,i)=>c.s===s?`<option value="${i}">${AB[s]} ${c.a} ${esc(c.t||"")}</option>`:"").join("")}</optgroup>`).join("");
+}
+
+const ro=new ResizeObserver(()=>{if(D){fit();draw()}});
+new MutationObserver(()=>{colours();draw()}).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{colours();draw()});
+fetch("traces.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  prep(d);colours();head();table();$("#msg").remove();fit();setT(0);ro.observe(fig);
+  const ni=D.chapters.findIndex(c=>c.s===2&&c.a===1);openChap(ni<0?0:ni);
+}).catch(e=>{$("#msg").textContent="The text data could not be loaded ("+e.message+")."});
+}
+</script>
+</body>
+</html>
