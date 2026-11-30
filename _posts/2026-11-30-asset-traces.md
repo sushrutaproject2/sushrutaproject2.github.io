@@ -15,7 +15,7 @@ In 2009 Ben Fry made [“The Preservation of Favoured Traces”](https://www.ben
 
 The Nepalese version of the _Suśrutasaṃhitā_ and the vulgate invite the same treatment. [Traces of the Suśrutasaṃhitā](https://sushrutaproject2.github.io/traces/) draws every word of both texts, all 186 adhyāyas, as a small stroke. Black is Nepalese text that the vulgate kept, saffron is text it altered, vermilion is text it added, and grey-blue is Nepalese text it does not have. Pressing **`Play ⏵`** turns the Nepalese text into the vulgate: the additions grow in and the dropped words fade away.
 
-![Traces of the Suśrutasaṃhitā, showing the vulgate state and the magnified text of Nidānasthāna 3]({{ site.baseurl }}/assets/img/2026-11-30-traces.png)
+[![Traces of the Suśrutasaṃhitā, showing the vulgate state and the magnified text of Nidānasthāna 3]({{ site.baseurl }}/assets/img/2026-11-30-traces.png)]({{ site.baseurl }}/traces/)
 
 ## What it shows
 
