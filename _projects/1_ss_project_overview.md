@@ -44,7 +44,7 @@ This recent research has also revealed that at some time after the ninth
 century, an aggressive campaign of editorial revision was applied to _The_
 _Compendium_, pervasively altering the text and generating the vulgate
 version that we know from printed editions today.  A graphic illustration
-of these alterations is provided by the interactive page “[Traces of the Suśrutasaṃhitā](https://sushrutaproject2.github.io/blog/2026/asset-traces/).”  
+of these alterations is provided by the interactive page “[Traces of the Suśrutasaṃhitā](https://sushrutaproject2.github.io/traces/).”  
 
 The present project will
 undertake detailed work based on much wider manuscript evidence in order
