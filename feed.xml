@@ -1,4 +1,71 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sushrutaproject2.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sushrutaproject2.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-06T05:27:33+00:00</updated><id>https://sushrutaproject2.github.io/feed.xml</id><title type="html">The Compendium of Suśruta in Time and Space</title><subtitle>A project on the history of medicine at the University of Alberta, studying the evolution of the Compendium of Suśruta between the ninth and nineteenth centuries.</subtitle><author><name>Dominik Wujastyk</name></author><entry><title type="html">Traces of the Suśrutasaṃhitā: From the Nepalese Version to the Vulgate</title><link href="https://sushrutaproject2.github.io/blog/2026/asset-traces/" rel="alternate" type="text/html" title="Traces of the Suśrutasaṃhitā: From the Nepalese Version to the Vulgate" /><published>2026-11-30T12:00:00+00:00</published><updated>2026-11-30T12:00:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/asset-traces</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/asset-traces/"><![CDATA[<p>This post is one of a series on the items in the <a href="https://sushrutaproject2.github.io/resources/">Assets</a> menu of this website, which I have written together with Claude.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sushrutaproject2.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sushrutaproject2.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-06T05:29:28+00:00</updated><id>https://sushrutaproject2.github.io/feed.xml</id><title type="html">The Compendium of Suśruta in Time and Space</title><subtitle>A project on the history of medicine at the University of Alberta, studying the evolution of the Compendium of Suśruta between the ninth and nineteenth centuries.</subtitle><author><name>Dominik Wujastyk</name></author><entry><title type="html">The Suśruta Project in 2026: the Year in Brief</title><link href="https://sushrutaproject2.github.io/blog/2026/year-end-2026/" rel="alternate" type="text/html" title="The Suśruta Project in 2026: the Year in Brief" /><published>2026-12-05T12:00:00+00:00</published><updated>2026-12-05T12:00:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/year-end-2026</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/year-end-2026/"><![CDATA[<p>The <a href="https://sushrutaproject2.github.io/blog/2026/susruta-project2-H1-2026-report/">half-year report</a> covered the philology of January to June: Gayadāsa, the oneiromancy verses, the <em>ity eke</em> passages. This post looks back over the whole year, and mostly at the edition, the translation and the tools.</p>
+
+<h2 id="some-numbers">Some numbers</h2>
+
+<p>The project’s repositories received about 2,800 commits in 2026:</p>
+
+<ul>
+  <li>1,255 to <a href="https://github.com/sushrutaproject1/Sushrutasamhita_Saktumiva2">Saktumiva 2</a>, the new home of the edition, set up in November 2025;</li>
+  <li>1,023 to <a href="https://github.com/sushrutaproject1/Sushrutasamhita_Saktumiva1">Saktumiva 1</a>, which holds the earlier edition files and the translation;</li>
+  <li>about 100 to the <a href="https://github.com/sushrutaproject/saktumiva2-editor">Saktumiva editor</a>;</li>
+  <li>about 400 to the three project websites.</li>
+</ul>
+
+<p>Jason Birch made over 500 of these commits, and Deepro Chakraborty, Harshal Bhatt and others contributed too.</p>
+
+<p>There were 30 releases. Saktumiva 1 reached version 6.0 in April, with consistent <code>xml:id</code>s throughout. In May the two edition repositories were released together, first after the reorganisation and then with IIIF image pointers for every witness, and the releases were archived on Zenodo. The project website appeared in a new design (version 2.0) on 1 November. The editor went through 23 releases in its first five weeks, from v0.1.0 on 3 November to v0.8.1 on 5 December.</p>
+
+<p>The editor counts as an edit everything it saves. In November and the first days of December it recorded 389 alignments corrected by hand, 55 passage splits and merges, and 98 published editions of whole sthānas with freshly generated apparatus. November alone saw 645 commits to Saktumiva 2, more than the previous ten months put together.</p>
+
+<h2 id="software-the-assets-menu">Software: the Assets menu</h2>
+
+<p>This autumn I wrote a series of programs with Claude, and they are now collected under the <a href="https://sushrutaproject2.github.io/resources/">Assets</a> menu of this site. Two of them matter most for the edition.</p>
+
+<p>The <strong><a href="https://sushrutaproject2.github.io/blog/2026/asset-saktumiva2-editor/">Saktumiva editor</a></strong> puts the critical text, its apparatus and the witnesses on one screen. Choosing a variant, adding a note, emending, correcting a transcription, fixing a bad alignment, or splitting or merging a passage are all done directly on that screen. Each decision is written back into the TEI files and committed to git, and Charles Li’s Saktumiva code re-collates the passage in the background. Before the editor, each of these changes meant going round three separate tools. Members of the project now use it every day, and it has already been used for other texts as well.</p>
+
+<p><strong><a href="https://sushrutaproject2.github.io/blog/2026/asset-traces/">Traces of the Suśrutasaṃhitā</a></strong> was inspired by Ben Fry’s visualization of Darwin’s <em>Origin of Species</em>. It draws every word of the Nepalese version and the 1938 vulgate, all 186 adhyāyas, and animates the change from one to the other. The headline figures are striking. About 35% of the vulgate’s words have no counterpart in the Nepalese version, and about 23% of the Nepalese words did not survive into the vulgate.</p>
+
+<p>The other assets are:</p>
+
+<ul>
+  <li>eTexts, a search across printed editions of the medical classics;</li>
+  <li>a search page for the SARIT and GRETIL corpora;</li>
+  <li>an index to Singh and Chunekar’s glossary of vegetable drugs;</li>
+  <li>a searchable bibliography with indexes of materia medica;</li>
+  <li>Sūcī, a bibliography manager;</li>
+  <li>TEI Scholar and TEI Author View, two extensions for VS Code.</li>
+</ul>
+
+<p>Less visible work went into the data itself. The spacing of words was normalised across the edition, the witnesses and the vulgate, and normalisation rules were learnt from the chapters already edited. We also began trial PDF exports in the style of our <em>Surgery on the Ears and Nose</em> volume.</p>
+
+<h2 id="adhyāyas-edited-and-translated">Adhyāyas edited and translated</h2>
+
+<p>Twenty-three adhyāyas are now both critically edited and translated:</p>
+
+<ul>
+  <li>Sūtrasthāna 1, 2, 13, 14 and 16</li>
+  <li>Nidānasthāna 1</li>
+  <li>Śārīrasthāna 1, 2, 3, 4 and 9</li>
+  <li>Cikitsāsthāna 4</li>
+  <li>Kalpasthāna 1–8, the whole sthāna</li>
+  <li>Uttaratantra 17, 64 (edited by Jason Birch) and 65</li>
+</ul>
+
+<p>New translations this year were Sūtrasthāna 6 and 29, Śārīrasthāna 4–10 (with Jan Gerris’s drafts, so that the first ten adhyāyas of the Śārīrasthāna are now translated or drafted), Uttaratantra 64, and an introduction to the Uttaratantra.</p>
+
+<h2 id="the-translation-grows">The translation grows</h2>
+
+<p>The working translation, maintained in LaTeX as one “incremental” book, grew this year from 34 files and 804 KB of source at the start of January to 45 files and 1,076 KB now. That is an increase of a third, from about 82,000 to 111,000 words of chapter text. The typeset volume, with its glossaries and indexes, now runs to 581 pages.</p>
+
+<h2 id="beyond-the-desk">Beyond the desk</h2>
+
+<p>In October and November members of the project visited libraries and collections in India and Nepal. In Jaipur these were the Āmer Śāstra Bhaṇḍār and the Sanjay Sharma Museum. In Kathmandu they were the Kaiser Library, the Āśā Saphū Kuthi, the Saṃśodhana Maṇḍala and the private library of the vaidya Madhu Bajra Bajracharya. In New Delhi we met officials at the Ministry of Culture and colleagues at Gyan Bharatam, and three of us spoke at the <em>Nirāmayatā</em> conference at the IIC. A new manuscript of Gayadāsa’s <em>Nyāyacandrikā</em>, RORI 6838, was described in August. In November Jason Birch compared a machine-assisted edition of Sūtrasthāna 6, made by Claude, with his own critical edition.</p>
+
+<h2 id="next-year">Next year</h2>
+
+<p>In 2027 we plan to bring the editor to a stable 1.0 release and to use it to finish more adhyāyas, particularly in the Sūtrasthāna and the Uttaratantra. The edition and the translation should then converge on a printed volume. Traces will be rebuilt as the edition advances, and later witnesses can be added to it as intermediate stages between the Nepalese version and the vulgate.</p>
+
+<p>My thanks go to everyone on the team, and to Charles Li, whose Saktumiva underlies the whole edition.</p>]]></content><author><name>Dominik Wujastyk and Claude AI</name></author><category term="SuśrutaProject" /><category term="annual_report" /><summary type="html"><![CDATA[Edition, translation and software work on the Suśrutasaṃhitā during 2026]]></summary></entry><entry><title type="html">Traces of the Suśrutasaṃhitā: From the Nepalese Version to the Vulgate</title><link href="https://sushrutaproject2.github.io/blog/2026/asset-traces/" rel="alternate" type="text/html" title="Traces of the Suśrutasaṃhitā: From the Nepalese Version to the Vulgate" /><published>2026-11-30T12:00:00+00:00</published><updated>2026-11-30T12:00:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/asset-traces</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/asset-traces/"><![CDATA[<p>This post is one of a series on the items in the <a href="https://sushrutaproject2.github.io/resources/">Assets</a> menu of this website, which I have written together with Claude.</p>
 
 <h2 id="the-idea">The idea</h2>
 
@@ -272,34 +339,4 @@ The underlying files are at <a href="https://github.com/wujastyk/bibliographies"
 
 <p>A useful consequence is that a new text can be added by putting a TEI file into a new folder of the repository. The converter was tested on all the texts of the SARIT library as well as on our own files.</p>
 
-<p>The source is at <a href="https://github.com/sushrutaproject/eTexts">github.com/sushrutaproject/eTexts</a>. Corrections are welcome: please send them as <a href="https://github.com/sushrutaproject/eTexts/issues">Issues</a>.</p>]]></content><author><name>Dominik Wujastyk</name></author><category term="SuśrutaProject" /><category term="assets" /><category term="eTexts" /><category term="TEI" /><category term="Ayurveda" /><category term="Claude" /><summary type="html"><![CDATA[Reading editions of six Sanskrit medical works with their commentaries, in IAST, with one search across them all]]></summary></entry><entry><title type="html">A Visit to Mahesh Raj Pant at the Saṃśodhana Maṇḍala, Kathmandu</title><link href="https://sushrutaproject2.github.io/blog/2026/visit-to-the-samshodhana-mandal/" rel="alternate" type="text/html" title="A Visit to Mahesh Raj Pant at the Saṃśodhana Maṇḍala, Kathmandu" /><published>2026-11-05T03:15:00+00:00</published><updated>2026-11-05T03:15:00+00:00</updated><id>https://sushrutaproject2.github.io/blog/2026/visit-to-the-samshodhana-mandal</id><content type="html" xml:base="https://sushrutaproject2.github.io/blog/2026/visit-to-the-samshodhana-mandal/"><![CDATA[<p>On 30 September 2026 we were invited by Prof. Diwakar Acharya to visit Mahesh Raj Pant at the Saṃśodhana Maṇḍala, the research institute founded by his father in Kathmandu. We were kindly received and deeply impressed by his wide knowledge of international scholarship and scholars. We were also impressed by his library, and by the work now under way to digitize his manuscript collection and publish the manuscript images on the internet.</p>
-
-<div class="row justify-content-center">
-  <div class="col-sm-5 mt-3 mt-md-0">
-    <figure class="figure"><a href="/assets/img/2026-09-30-samshodhana-mandal-mahesh-raj-pant.jpeg" class="zoom"><img src="/assets/img/2026-09-30-samshodhana-mandal-mahesh-raj-pant.jpeg" class="img-fluid rounded z-depth-1" alt="Dominik Wujastyk, Mahesh Raj Pant and Diwakar Acharya standing together in a sitting room" loading="eager" /></a>
-  <figcaption class="caption">L–R: Dominik Wujastyk, Mahesh Raj Pant, Diwakar Acharya. Kathmandu, 30 September 2026.</figcaption>
-</figure>
-
-  </div>
-</div>
-
-<h2 id="the-saṃśodhana-maṇḍala">The Saṃśodhana Maṇḍala</h2>
-
-<p>The Saṃśodhana Maṇḍala (संशोधन मण्डल), “The Revision Board,” is a private research institute for Nepalese history and Sanskrit studies. It was founded on 20 September 1952 by the polymath Naya Raj Pant (Nayarāja Panta) as a group of twenty-one scholars. Their first task was to correct the errors in Balchandra Sharma’s history of Nepal, published the year before. The institute’s work has remained true to its name: it corrects mistaken historical claims about Nepal by going back to inscriptions, documents and other primary sources. It also works on language, Nepalese culture and the Vedic tradition. Since 1964 it has published <em>Pūrṇimā</em>, a quarterly journal devoted mainly to history. After Naya Raj Pant’s death in 2002, his sons Dinesh Raj Pant and Mahesh Raj Pant took over the running of the institute. In 2011 it received the Jagadamba Shree Puraskar, one of Nepal’s highest literary awards (<a href="https://en.wikipedia.org/wiki/Sa%E1%B9%83%C5%9Bodhana_Ma%E1%B9%87%E1%B8%8Dala">Wikipedia</a>).</p>
-
-<div class="row justify-content-center">
-  <div class="col-sm-5 mt-3 mt-md-0">
-    <figure class="figure"><a href="/assets/img/2026-09-30-purnima-title-page.jpeg" class="zoom"><img src="/assets/img/2026-09-30-purnima-title-page.jpeg" class="img-fluid rounded z-depth-1" alt="Title page of the journal Pūrṇimā in Devanāgarī, naming Maheśarāja Panta and Dineśarāja Panta as editors" loading="lazy" /></a>
-  <figcaption class="caption">Title page of an early issue of <em>Pūrṇimā</em> (year 1, no. 3), “a quarterly journal devoted mainly to history,” edited by Mahesh Raj Pant and Dinesh Raj Pant and published by Devīprasāda Bhaṇḍārī for the Saṃśodhana Maṇḍala.</figcaption>
-</figure>
-
-  </div>
-</div>
-
-<p>We thank Mahesh Raj Pant for his generous hospitality, and Prof. Diwakar Acharya for arranging the visit.</p>
-
-<h2 id="web-sources">Web sources</h2>
-
-<ul>
-  <li><a href="https://en.wikipedia.org/wiki/Sa%E1%B9%83%C5%9Bodhana_Ma%E1%B9%87%E1%B8%8Dala">Saṃśodhana Maṇḍala</a>, Wikipedia</li>
-</ul>]]></content><author><name>Dominik Wujastyk</name></author><category term="Kathmandu" /><category term="Nepal" /><category term="manuscripts" /><category term="libraries" /><category term="digitization" /><summary type="html"><![CDATA[Meeting Mahesh Raj Pant, director of the Saṃśodhana Maṇḍala, and seeing his library and manuscript collection]]></summary></entry></feed>
+<p>The source is at <a href="https://github.com/sushrutaproject/eTexts">github.com/sushrutaproject/eTexts</a>. Corrections are welcome: please send them as <a href="https://github.com/sushrutaproject/eTexts/issues">Issues</a>.</p>]]></content><author><name>Dominik Wujastyk</name></author><category term="SuśrutaProject" /><category term="assets" /><category term="eTexts" /><category term="TEI" /><category term="Ayurveda" /><category term="Claude" /><summary type="html"><![CDATA[Reading editions of six Sanskrit medical works with their commentaries, in IAST, with one search across them all]]></summary></entry></feed>
