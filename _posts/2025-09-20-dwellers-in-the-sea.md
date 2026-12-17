@@ -14,7 +14,7 @@ The following post illustrates the creative philological process that can lead t
 
 During an online reading seminar, we were puzzled by the Nepalese manuscript readings of passage SS 3.1.3. In the vulgate version, the passage reads {% cite susr-1938 -l 338 %}:
 
-> tad ekam anekeṣāṃ kṣetrajñānām adhiṣṭhānaṃ samudra **ivaudakanāṃ** bhāvānām ||
+> tad ekaṃ bahūnāṃ kṣetrajñānām adhiṣṭhānaṃ samudra **ivaudkānāṃ** bhāvānām ||
 >
 > That One is the foundation of the many Witnesses, just like the ocean for aquatic (audaka) beings.
 
