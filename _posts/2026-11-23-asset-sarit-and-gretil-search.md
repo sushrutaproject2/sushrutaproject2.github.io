@@ -11,7 +11,7 @@ This post is one of a series on the items in the [Assets](https://sushrutaprojec
 
 ## What it is
 
-[SARIT and GRETIL Corpus Search](https://wujastyk.github.io/SARIT-corpus/) is a search page for two large collections of electronic texts in Sanskrit and other Indian languages.
+[SARIT and GRETIL Corpus Search](https://indology.github.io/SARIT-corpus/) is a search page for two large collections of electronic texts in Sanskrit and other Indian languages.
 
 One can search for a phrase, for all or any of a set of words, or with a regular expression. The search can be told to ignore diacritics, word division, and the difference between anusvāra and the class nasals, which matters a great deal when the same word may have been typed _saṃkhyā_ in one text and _saṅkhyā_ in another. The search term can be typed in IAST, Devanāgarī, Harvard-Kyoto, Velthuis, SLP1 or ITRANS, and the results shown in IAST or Devanāgarī.
 

@@ -7,4 +7,4 @@ nav: false
 nav_order: 5
 ---
 
-- [Word- and phrase- search across hundreds of electronic texts](https://wujastyk.github.io/SARIT-corpus/).
+- [Word- and phrase- search across hundreds of electronic texts](https://indology.github.io/SARIT-corpus/).
